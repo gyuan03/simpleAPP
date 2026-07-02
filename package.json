@@ -1,0 +1,17 @@
+{
+  "name": "express-jenkins-demo",
+  "version": "1.0.0",
+  "description": "Minimal Express app for practicing dockerized Jenkins CI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest --colors"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
